@@ -9,9 +9,11 @@ pinned: false
 ---
 # Interactive Image Segmentation Explorer
 
-**Assignment 2 — Image Analysis Course, University of Bern**
+**Image Analysis course project, University of Bern** · **[Live demo on Hugging Face](https://huggingface.co/spaces/guillemarin08/segmentation-explorer)**
 
 An interactive Streamlit app that teaches three classic image segmentation algorithms through hands-on exploration.
+
+**Stack:** Python, Streamlit, scikit-image, scikit-learn, Docker, Hugging Face Spaces.
 
 ---
 
@@ -32,8 +34,9 @@ For each method you can tune the key parameters and immediately see the effect o
 ## Local Setup
 
 ```bash
-# 1. Clone / download this repo
-cd segmentation_app
+# 1. Clone this repo
+git clone https://github.com/guillemarin08/segmentation-explorer.git
+cd segmentation-explorer
 
 # 2. Create a virtual environment (optional but recommended)
 python -m venv .venv
@@ -52,7 +55,7 @@ The app opens at `http://localhost:8501`.
 
 ## Hugging Face Space
 
-**Live demo:** `https://huggingface.co/spaces/guillemarin08/segmentation-explorer`
+**Live demo:** <https://huggingface.co/spaces/guillemarin08/segmentation-explorer>
 
 
 ---
@@ -65,8 +68,8 @@ The app opens at `http://localhost:8501`.
 
 ## Project Structure
 
-```
-segmentation_app/
+```text
+segmentation-explorer/
 ├── app.py                  # Streamlit UI — layout, controls, display
 ├── processing.py           # Thresholding, K-Means, Watershed algorithms
 ├── metrics.py              # Quantitative diagnostics
@@ -79,7 +82,7 @@ segmentation_app/
 ├── screenshots/
 │   └── image.png
 └── docs/
-    └── design_choices.md
+    └── design_choices.md   # Why these algorithms, parameters and UI
 ```
 
 ---
